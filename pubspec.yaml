@@ -31,6 +31,7 @@ flutter:
 
   assets:
     - assets/images/piclogo.svg
+    - assets/forredme/
 
   fonts:
     - family: Montserrat
